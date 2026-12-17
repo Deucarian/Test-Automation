@@ -1,8 +1,8 @@
-# Deucarian Test Automation
+# KernKit Test Automation
 
 `com.deucarian.test-automation` is an editor-only validation tooling package. It provides reusable Unity batch-mode test entry points that emit durable JSON and text result files for EditMode and PlayMode runs.
 
-This package must not ship in player builds. It is optional tooling for Deucarian package validation projects. Direct Unity `-runTests` may still be used when it is reliable; this package standardizes the fallback path.
+This package must not ship in player builds. It is optional tooling for KernKit package validation projects. Direct Unity `-runTests` may still be used when it is reliable; this package standardizes the fallback path.
 
 ## Commands
 
@@ -44,19 +44,19 @@ Do not use this package to take ownership of capabilities outside its `AGENTS.md
 
 ## Quick Start
 
-1. Install the package through Deucarian Package Installer or Unity Package Manager using the URL above.
+1. Install the package through KernKit Package Installer or Unity Package Manager using the URL above.
 2. Let Unity finish resolving packages and compiling assemblies.
 3. Start from the package README sections above and the public runtime/editor APIs in this repository.
 
 ## Integrations
 
-The editor assembly depends on `com.deucarian.editor` and contributes a Developer card and stable tool entry to Deucarian Control Center. Batch entry points remain public and unchanged.
+The editor assembly depends on `com.deucarian.editor` and contributes a Developer card and stable tool entry to KernKits Control Center. Batch entry points remain public and unchanged.
 
 Install optional companion packages only when their owned capability is needed by production code, samples, or tests.
 
 ## Troubleshooting
 
-- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required Deucarian dependencies are installed.
+- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required KernKit dependencies are installed.
 - Unity compile errors after install: let Package Manager finish resolving dependencies, then check asmdef references against `package.json` dependencies.
 - Behavior appears to belong in another package: consult `AGENTS.md` and the Package Registry governance docs before moving or duplicating code.
 
